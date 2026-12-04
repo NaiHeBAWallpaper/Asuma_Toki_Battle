@@ -1,3 +1,5 @@
+![Asuma Toki (Battle) wallpaper preview](assets/loading.jpg)
+
 # Asuma Toki (Battle)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
